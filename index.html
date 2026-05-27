@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biscoito de Polvilho Assado - Artesanal e Delicioso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">🍪 Biscoito de Polvilho</div>
+            <nav class="nav">
+                <a href="#produtos">Produtos</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Biscoito de Polvilho Assado</h2>
+            <p>Crocante, Saboroso e Artesanal</p>
+            <a href="#produtos" class="btn-primary">Comprar Agora</a>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2>Sobre Nosso Biscoito</h2>
+            <p>Biscoito de polvilho artesanal, assado fresquinho! Disponível nos sabores 
+            Queijo e Tradicional. Crocancia garantida em cada rosquinha!</p>
+        </div>
+    </section>
+
+    <!-- Produtos Section -->
+    <section id="produtos" class="produtos">
+        <div class="container">
+            <h2>Nossos Produtos</h2>
+            <div class="produtos-grid">
+                <!-- Produto 1 -->
+                <div class="produto-card">
+                    <div class="produto-emoji">🧀</div>
+                    <h3>Sabor Queijo</h3>
+                    <p>Biscoito de polvilho assado com delicioso sabor de queijo</p>
+                    <div class="preco">R$ 12,00</div>
+                    <button class="btn-comprar" onclick="abrirWhatsapp('Quero comprar: Biscoito Polvilho Sabor Queijo')">
+                        Comprar
+                    </button>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="produto-card">
+                    <div class="produto-emoji">🥖</div>
+                    <h3>Sabor Tradicional</h3>
+                    <p>Clássico biscoito de polvilho assado, simples e delicioso</p>
+                    <div class="preco">R$ 10,00</div>
+                    <button class="btn-comprar" onclick="abrirWhatsapp('Quero comprar: Biscoito Polvilho Sabor Tradicional')">
+                        Comprar
+                    </button>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="produto-card destaque">
+                    <div class="badge">PROMOÇÃO</div>
+                    <div class="produto-emoji">🎁</div>
+                    <h3>Kit Econômico</h3>
+                    <p>1 Queijo + 1 Tradicional. Melhor preço!</p>
+                    <div class="preco">R$ 20,00</div>
+                    <button class="btn-comprar" onclick="abrirWhatsapp('Quero comprar: Kit Econômico (1 Queijo + 1 Tradicional)')">
+                        Comprar Agora
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Por que escolher -->
+    <section class="razoes">
+        <div class="container">
+            <h2>Por Que Nos Escolher?</h2>
+            <div class="razoes-grid">
+                <div class="razao-item">
+                    <h3>✨ Artesanal</h3>
+                    <p>Feito com carinho e dedicação</p>
+                </div>
+                <div class="razao-item">
+                    <h3>🔥 Assado Fresco</h3>
+                    <p>Crocancia garantida</p>
+                </div>
+                <div class="razao-item">
+                    <h3>👍 Qualidade</h3>
+                    <p>Ingredientes selecionados</p>
+                </div>
+                <div class="razao-item">
+                    <h3>📱 Fácil Compra</h3>
+                    <p>Compre pelo WhatsApp</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <p>Ficou com dúvidas? Fale com a gente!</p>
+            <a href="https://wa.me/5527988381971" target="_blank" class="btn-whatsapp">
+                💬 Conversar no WhatsApp
+            </a>
+            <p class="whatsapp-numero">(27) 98838-1971</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Biscoito de Polvilho Assado. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
